@@ -2,7 +2,9 @@
 
 Landing page 3D untuk Sorot, merek kamera analog fiktif. Semua adegan dirender di Blender, lalu diputar mengikuti guliran halaman.
 
-![Film pembuka Sorot S1](pratinjau/film.gif)
+**[Buka demo langsung](https://zyhni.github.io/sorot-s1/)**
+
+[![Film pembuka Sorot S1](pratinjau/film.gif)](https://zyhni.github.io/sorot-s1/)
 
 | | |
 |---|---|
